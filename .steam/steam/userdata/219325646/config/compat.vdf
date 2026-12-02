@@ -1,0 +1,603 @@
+"platform_overrides"
+{
+	"250900"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1794680"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3764200"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"883710"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"667600"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1621690"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1030300"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"620"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3784030"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"286690"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2835570"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2663530"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"447530"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2162800"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3405340"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3489700"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1174180"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"335300"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2163330"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"4421010"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1384160"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"502280"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"743890"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"743900"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"999020"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3390"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"601150"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3238670"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"4001890"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2050650"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3832490"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1693980"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3280350"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2321470"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"329050"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"292030"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2627260"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1325200"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2838510"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2561580"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2491040"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"310360"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"410890"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"472870"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"526490"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"577480"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"668350"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1034940"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1243670"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1941110"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"550340"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"639490"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"406550"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2054970"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"48000"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"304430"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1342260"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1086940"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1364780"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3265700"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1902490"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"339340"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"304240"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"367520"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3357650"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1003590"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2638890"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2420510"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2510710"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"4115450"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3404260"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1778820"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1623730"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2379780"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3772810"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1145350"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1755910"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3681010"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1903340"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1245620"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"570940"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"78000"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3320"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3380"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"250180"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"363440"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"374320"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"418370"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"495050"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"520440"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"522880"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"631510"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"761600"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1002300"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1392860"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1421250"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1475810"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1602010"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1608290"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1798010"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1798020"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1809540"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1940340"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"1996010"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2062430"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2089600"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2129530"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2171440"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2183650"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2527500"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2701440"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"2725260"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3046600"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3135200"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3339420"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3837340"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"3934270"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"4175330"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"952060"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+	"4474710"
+	{
+		"dest"		"linux"
+		"src"		"windows"
+	}
+}
