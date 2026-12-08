@@ -32,7 +32,7 @@ calendar_credentials_v1 = true
 
 [theme_templates]
 applied_builtin_ids = "alacritty btop cava foot gtk3 gtk4 kcolorscheme kitty luciole mango qt"
-applied_community_ids = "brave brave-origin discord fastfetch fuzzel heroiclauncher hyprtoolkit libreoffice micro neovim obs papirus-icons steam tauon yazi"
+applied_community_ids = "brave brave-origin discord fastfetch fuzzel gruvbox-plus-icons heroiclauncher hyprtoolkit libreoffice micro neovim obs steam tauon yazi"
 
 [wallpaper_panel]
 flatten = true

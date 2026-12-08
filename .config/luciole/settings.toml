@@ -1,18 +1,35 @@
 schema_version = 1
 
 [browser]
+accessed_column_width = 156
 always_show_status_bar = true
 background_opacity = 0.4
+chooser_directories_first = true
+chooser_hidden_last = false
+chooser_show_hidden = true
 chooser_show_preview = true
+chooser_sort_by = "created"
+chooser_sort_descending = true
 corner_radius_scale = 0.0
+created_column_width = 156
 density = "comfortable"
 directories_first = true
 grid_icon_size = 128
+group_column_width = 128
 hidden_last = false
+items_column_width = 96
+location_column_width = 260
+modified_column_width = 156
+name_column_width = 960
+owner_column_width = 128
+permissions_column_width = 112
 show_created_column = true
 show_hidden = true
 show_modified_column = false
+show_sidebar = true
+size_column_width = 118
 sort_by = "created"
 sort_descending = true
 terminal_command = "foot --app-id=Luciole"
+type_column_width = 152
 view_mode = "grid"

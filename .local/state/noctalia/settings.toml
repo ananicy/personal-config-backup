@@ -1,11 +1,11 @@
 config_version = 20
 
 [accessibility]
-ui_scale = 1.2500000111758709
+ui_scale = 1.0500000081956387
 
 [audio]
 notification_sound = "/home/lemontree/Drive/4TB Drive/Sound effects/terminal_on.mp3"
-sound_volume = 0.99999997764825821
+sound_volume = 0.9999999776482582
 volume_change_sound = "/home/lemontree/Drive/4TB Drive/Sound effects/Choosing.wav"
 
 [bar]
@@ -15,51 +15,74 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
     background_opacity = 0.0
     capsule = true
     capsule_border = "primary"
-    capsule_opacity = 0.39999999105930328
+    capsule_opacity = 0.3999999910593033
     capsule_radius = 6
     center = [ "group:g3" ]
     color = "primary"
     contact_shadow = false
     end = [ "group:g2" ]
+    font_scale = 1.0299999844282866
     font_weight = 700
+    layer = "auto"
     margin_edge = 0
     margin_ends = 0
     padding = 7
-    scale = 2.0000000223517418
+    scale = 2.000000022351742
     start = [ "group:g1", "workspaces" ]
     thickness = 45
     widget_spacing = 2
 
         [bar.Default-Bar.monitor.DP-2]
-        center = []
         enabled = false
-        end = []
-        start = [ "group:g1", "RAM_CUSTOM", "group:g2", "VRAM", "UP", "DOWN" ]
+        position = "bottom"
 
             [[bar.Default-Bar.monitor.DP-2.capsule_group]]
             accordion = false
             accordion_direction = "end"
-            border = "#53EAFD"
+            border = "primary"
             border_width = 1.0
             enabled = true
             fill = "surface_container"
             id = "g1"
-            members = [ "CPU_CUSTOM", "custom_button_blue", "CPU_TEMP" ]
-            opacity = 0.39999997615814209
+            members = [ "clock", "custom_button_default", "date" ]
+            opacity = 0.4000000059604645
             padding = 6.0
             radius = 6.0
-            widget_spacing = 0
 
             [[bar.Default-Bar.monitor.DP-2.capsule_group]]
             accordion = false
             accordion_direction = "end"
-            border = "#7BF1A8"
+            border = "primary"
             border_width = 1.0
             enabled = true
             fill = "surface_container"
             id = "g2"
-            members = [ "GPU", "custom_button_green", "GPU_TEMP" ]
-            opacity = 0.39999997615814209
+            members = [
+                "tray",
+                "custom_button_default",
+                "notifications",
+                "bluetooth",
+                "widget",
+                "power_profile",
+                "speedtest-widget",
+                "widget_3",
+                "mpvpaper",
+                "bar"
+            ]
+            opacity = 0.4000000059604645
+            padding = 6.0
+            radius = 6.0
+
+            [[bar.Default-Bar.monitor.DP-2.capsule_group]]
+            accordion = false
+            accordion_direction = "end"
+            border = "primary"
+            border_width = 1.0
+            enabled = false
+            fill = "surface_container"
+            id = "g3"
+            members = [ "active_window", "custom_button_default", "media" ]
+            opacity = 0.3999999761581421
             padding = 6.0
             radius = 6.0
             widget_spacing = 0
@@ -73,7 +96,7 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
         fill = "surface_container"
         id = "g1"
         members = [ "clock", "custom_button_default", "date" ]
-        opacity = 0.40000000596046448
+        opacity = 0.4000000059604645
         padding = 6.0
         radius = 6.0
 
@@ -94,9 +117,10 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
             "power_profile",
             "speedtest-widget",
             "widget_3",
-            "mpvpaper"
+            "mpvpaper",
+            "bar"
         ]
-        opacity = 0.40000000596046448
+        opacity = 0.4000000059604645
         padding = 6.0
         radius = 6.0
 
@@ -109,7 +133,7 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
         fill = "surface_container"
         id = "g3"
         members = [ "active_window", "custom_button_default", "media" ]
-        opacity = 0.39999997615814209
+        opacity = 0.3999999761581421
         padding = 6.0
         radius = 6.0
         widget_spacing = 0
@@ -118,25 +142,25 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
     background_opacity = 0.0
     capsule = true
     capsule_border = "primary"
-    capsule_opacity = 0.39999999105930328
+    capsule_opacity = 0.3999999910593033
     capsule_radius = 6
     center = []
     color = "primary"
     contact_shadow = false
     enabled = false
     end = []
+    font_scale = 1.0599999837577343
     font_weight = 700
     layer = "overlay"
     margin_edge = 0
     margin_ends = 0
     padding = 7
-    scale = 2.0000000223517418
+    scale = 2.000000022351742
     start = [ "group:g1", "media", "active_window", "volume" ]
     thickness = 45
     widget_spacing = 2
 
         [bar.Fullscreen-Bar.monitor.DP-1]
-        enabled = true
         end = [ "media", "group:g3" ]
         start = [ "group:g1", "RAM_CUSTOM", "group:g2", "VRAM", "UP", "DOWN" ]
 
@@ -149,7 +173,7 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
             fill = "surface_container"
             id = "g1"
             members = [ "CPU_CUSTOM", "custom_button_blue", "CPU_TEMP" ]
-            opacity = 0.39999997615814209
+            opacity = 0.3999999761581421
             padding = 6.0
             radius = 6.0
             widget_spacing = 0
@@ -163,7 +187,7 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
             fill = "surface_container"
             id = "g2"
             members = [ "GPU", "custom_button_green", "GPU_TEMP" ]
-            opacity = 0.39999997615814209
+            opacity = 0.3999999761581421
             padding = 6.0
             radius = 6.0
             widget_spacing = 0
@@ -177,7 +201,7 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
             fill = "surface_container"
             id = "g3"
             members = [ "clock", "date" ]
-            opacity = 0.39999997615814209
+            opacity = 0.3999999761581421
             padding = 6.0
             radius = 6.0
             widget_spacing = 7
@@ -190,7 +214,7 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
         fill = "surface_container"
         id = "g1"
         members = [ "date", "clock" ]
-        opacity = 0.39999997615814209
+        opacity = 0.3999999761581421
         padding = 6.0
         radius = 6.0
         widget_spacing = 7
@@ -229,12 +253,12 @@ widget_order = []
     [desktop_widgets.widget]
 
 [dock]
-background_opacity = 0.0099999997764825821
+background_opacity = 0.009999999776482582
 border = "primary"
 border_width = 4.0
 enabled = false
 icon_size = 64
-inactive_opacity = 0.74999998323619366
+inactive_opacity = 0.7499999832361937
 launcher_custom_image = "/home/lemontree/Drive/4TB Drive/Avatar Cut Out/dibujo-24.png"
 launcher_position = "start"
 margin_edge = 2
@@ -242,15 +266,16 @@ pinned = [
     "steam",
     "com.heroicgameslauncher.hgl",
     "page.kramo.Cartridges",
-    "recomplauncher_0.90.0-beta.13_amd64",
     "com.shellyorg.shelly",
     "brave-origin",
     "org.gnome.TextEditor",
     "proton-pass",
     "proton.vpn.app.gtk",
     "proton-mail",
+    "Proton Authenticator",
     "com.ktechpit.ultimate-media-downloader",
     "cachyos-hello",
+    "cachyos-pi",
     "org.cachyos.scx-manager",
     "org.cachyos.KernelManager",
     "localsend",
@@ -285,7 +310,7 @@ behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
 address = "BROOKSHIRE, USA"
 
 [lockscreen]
-blur_intensity = 0.74999998323619366
+blur_intensity = 0.7499999832361937
 
 [lockscreen_widgets]
 enabled = true
@@ -301,7 +326,8 @@ widget_order = [
     "lockscreen-widget-0000000000000004",
     "lockscreen-widget-0000000000000005",
     "lockscreen-widget-0000000000000006",
-    "lockscreen-widget-0000000000000007"
+    "lockscreen-widget-0000000000000007",
+    "lockscreen-login-box@DP-3"
 ]
 
     [lockscreen_widgets.grid]
@@ -312,7 +338,7 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
     box_height = 196.0
     box_width = 784.0
-    cx = 1720.0
+    cx = 1720.0001220703125
     cy = 1264.0
     output = "DP-1"
     placement_height = 1440.0
@@ -327,6 +353,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -335,11 +362,11 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
     box_height = 196.0
     box_width = 784.0
-    cx = 720.00006103515625
-    cy = 226.0
+    cx = 1280.000244140625
+    cy = 127.125
     output = "DP-2"
-    placement_height = 2560.0
-    placement_width = 1440.0
+    placement_height = 1440.0
+    placement_width = 2560.0
     rotation = 0.0
     type = "login_box"
 
@@ -350,6 +377,36 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1720.0
+    cy = 1258.0
+    output = "DP-3"
+    placement_height = 1440.0
+    placement_width = 3440.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -358,11 +415,11 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 1720.0
-    cy = 1197.3333740234375
+    cx = 960.0000610351562
+    cy = 898.0
     output = "HDMI-A-1"
-    placement_height = 1440.0
-    placement_width = 3440.0
+    placement_height = 1080.0
+    placement_width = 1920.0
     rotation = 0.0
     type = "login_box"
 
@@ -378,6 +435,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -401,6 +459,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -409,7 +468,7 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
     box_height = 256.0
     box_width = 512.0
-    cx = 312.00003051757812
+    cx = 312.00006103515625
     cy = 208.0
     output = "DP-1"
     placement_height = 1440.0
@@ -423,7 +482,7 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
     box_height = 256.0
     box_width = 512.0
-    cx = 3128.000244140625
+    cx = 3128.00048828125
     cy = 208.0
     output = "DP-1"
     placement_height = 1440.0
@@ -441,7 +500,7 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
     box_height = 256.0
     box_width = 512.0
-    cx = 3128.000244140625
+    cx = 3128.00048828125
     cy = 528.0
     output = "DP-1"
     placement_height = 1440.0
@@ -475,7 +534,7 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000005]
     box_height = 256.0
     box_width = 512.0
-    cx = 312.00003051757812
+    cx = 312.00006103515625
     cy = 528.0
     output = "DP-1"
     placement_height = 1440.0
@@ -489,7 +548,7 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000006]
     box_height = 576.0
     box_width = 768.0
-    cx = 1720.0
+    cx = 1720.0001220703125
     cy = 368.0
     output = "DP-1"
     placement_height = 1440.0
@@ -500,7 +559,7 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000007]
     box_height = 256.0
     box_width = 512.0
-    cx = 312.00003051757812
+    cx = 312.00006103515625
     cy = 848.0
     output = "DP-1"
     placement_height = 1440.0
@@ -509,13 +568,13 @@ widget_order = [
     type = "media_player"
 
 [notification]
-background_opacity = 0.0099999997764825821
+background_opacity = 0.009999999776482582
 monitors = [ "DP-1" ]
 position = "top_left"
-scale = 1.2500000111758709
+scale = 1.250000011175871
 
 [osd]
-background_opacity = 0.0099999997764825821
+background_opacity = 0.009999999776482582
 scale = 1.25
 
     [osd.kinds]
@@ -539,6 +598,16 @@ panel_layer = "overlay"
 list_mode = true
 panel_layer = "overlay"
 panel_position = "center"
+
+[plugin_settings."icefish/phone-connect"]
+details_placement = "floating"
+details_position = "center"
+details_widget_position = "center"
+panel_placement = "floating"
+
+[plugin_settings."ishan0121/wallpaper-deck"]
+backend_mode = "custom"
+default_sort_mode = "newest"
 
 [plugin_settings."joshuaslate/shelly"]
 interval = 100
@@ -592,7 +661,8 @@ enabled = [
     "ezequiel/mango_layouts",
     "noctalia/mpvpaper",
     "alexander/game-launcher",
-    "nilsonlinux/speedtest-meter"
+    "nilsonlinux/speedtest-meter",
+    "icefish/phone-connect"
 ]
 
     [[plugins.source]]
@@ -614,7 +684,7 @@ lang = "en"
 polkit_agent = true
 settings_show_advanced = true
 settings_window_translucent = true
-ui_scale = 1.2500000111758709
+ui_scale = 1.250000011175871
 
     [shell.launcher]
     pinned = [
@@ -627,8 +697,10 @@ ui_scale = 1.2500000111758709
         "org.cachyos.KernelManager",
         "org.cachyos.scx-manager",
         "heroic",
+        "io.missioncenter.MissionCenter",
         "brave-origin",
-        "io.missioncenter.MissionCenter"
+        "cachyos-pi",
+        "arch-update"
     ]
     width = 750
 
@@ -695,7 +767,7 @@ ui_scale = 1.2500000111758709
     variant = "default"
 
     [shell.shadow]
-    alpha = 0.39999999105930328
+    alpha = 0.3999999910593033
     direction = "down_left"
 
 [system.monitor]
@@ -723,14 +795,14 @@ wallpaper_scheme = "m3-tonal-spot"
         "fuzzel",
         "fastfetch",
         "obs",
+        "gruvbox-plus-icons",
         "hyprtoolkit",
-        "papirus-icons",
         "yazi"
     ]
 
 [wallpaper]
-directory = "/home/lemontree/Pictures/Wallpaper/Wallpaper"
-per_monitor_directories = true
+directory = "/home/lemontree/Pictures/Wallpaper/DP-1"
+fill_color = "primary"
 transition_on_startup = true
 
     [wallpaper.automation]
@@ -738,10 +810,10 @@ transition_on_startup = true
     order = "alphabetical"
 
     [wallpaper.default]
-    path = "/home/lemontree/Pictures/Wallpaper/Wallpaper/tk.jpeg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6k1dj7.jpg"
 
     [wallpaper.last]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6leqjw.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6k1dj7.jpg"
 
     [wallpaper.monitor.DP-1]
     directory = "/home/lemontree/Pictures/Wallpaper/DP-1"
@@ -750,10 +822,10 @@ transition_on_startup = true
     directory = "/home/lemontree/Pictures/Wallpaper/DP-2"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6leqjw.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6k1dj7.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-2/wallhaven-6leqjw.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6k1dj7.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/home/lemontree/Drive/4TB Drive/Wallpaper/wallhaven-6k38g7.jpg"
@@ -795,7 +867,7 @@ type = "sysmon"
 capsule = true
 capsule_border = "#A3B3FF"
 capsule_foreground = "#A3B3FF"
-capsule_opacity = 0.40000000000000002
+capsule_opacity = 0.4
 color = "#A3B3FF"
 highlight_color = "#A3B3FF"
 icon_color = "#A3B3FF"
@@ -830,7 +902,7 @@ type = "sysmon"
 capsule = true
 capsule_border = "#FFA1AD"
 capsule_foreground = "#FFA1AD"
-capsule_opacity = 0.40000000000000002
+capsule_opacity = 0.4
 color = "#FFA1AD"
 highlight_color = "#FFA1AD"
 icon_color = "#FFA1AD"
@@ -841,7 +913,7 @@ type = "sysmon"
 capsule = true
 capsule_border = "#F4A8FF"
 capsule_foreground = "#F4A8FF"
-capsule_opacity = 0.40000000000000002
+capsule_opacity = 0.4
 color = "#F4A8FF"
 highlight_color = "#F4A8FF"
 icon_color = "#F4A8FF"
@@ -853,7 +925,7 @@ type = "sysmon"
 capsule = true
 capsule_border = "#FFDF20"
 capsule_foreground = "#FFDF20"
-capsule_opacity = 0.40000000000000002
+capsule_opacity = 0.4
 color = "#FFDF20"
 highlight_color = "#FFDF20"
 icon_color = "#FFDF20"
@@ -875,6 +947,9 @@ capsule_radius = 6
 high_color = "secondary"
 show_when_idle = true
 width = 200
+
+[widget.bar]
+type = "icefish/phone-connect:bar"
 
 [widget.battery]
 capsule = true
@@ -921,7 +996,7 @@ color = "primary"
 
 [widget.media]
 capsule = true
-capsule_opacity = 0.40000000000000002
+capsule_opacity = 0.4
 max_length = 450
 min_length = 0
 title_scroll = "always"
