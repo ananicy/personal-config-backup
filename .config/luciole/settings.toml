@@ -23,6 +23,7 @@ modified_column_width = 156
 name_column_width = 960
 owner_column_width = 128
 permissions_column_width = 112
+preview_width = 320
 show_created_column = true
 show_hidden = true
 show_modified_column = false

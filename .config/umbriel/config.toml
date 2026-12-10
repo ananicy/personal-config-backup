@@ -1,0 +1,18 @@
+[environment]
+QT_QPA_PLATFORMTHEME = "qt6ct"
+QT_QPA_PLATFORMTHEME_QT6 = "qt6ct"
+
+[include]
+files = [
+  "~/.config/umbriel/sources/cursors.toml",
+  "~/.config/umbriel/sources/keybinds.toml",
+  "~/.config/umbriel/sources/autostart.toml",
+  "~/.config/umbriel/sources/monitors.toml",
+  "~/.config/umbriel/sources/looks.toml",
+  "~/.config/umbriel/sources/rules.toml",
+  "~/.config/umbriel/sources/layouts.toml",
+  "~/.config/umbriel/sources/behavior.toml"
+]
+
+[include.optional]
+files = ["noctalia.toml"]

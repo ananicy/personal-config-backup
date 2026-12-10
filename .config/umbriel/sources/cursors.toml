@@ -1,0 +1,16 @@
+[input.focus]
+follows_mouse = "sloppy"
+follows_mouse_max_scroll = 0.0
+
+[input.cursor]
+theme = "breeze_cursors"
+size = 50
+hardware_cursor = true
+follows_focus = true
+warp_on_open = true
+hide_when_typing = false
+hide_timeout_ms = 0
+hide_on_touch = true
+
+[input.keyboard]
+numlock_toggle = true

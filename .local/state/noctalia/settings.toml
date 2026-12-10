@@ -147,7 +147,6 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
     center = []
     color = "primary"
     contact_shadow = false
-    enabled = false
     end = []
     font_scale = 1.0599999837577343
     font_weight = 700
@@ -781,7 +780,20 @@ source = "wallpaper"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "alacritty", "btop", "cava", "foot", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "mango", "qt" ]
+    builtin_ids = [
+        "alacritty",
+        "btop",
+        "cava",
+        "foot",
+        "gtk3",
+        "gtk4",
+        "kcolorscheme",
+        "kitty",
+        "luciole",
+        "mango",
+        "qt",
+        "umbriel"
+    ]
     community_ids = [
         "tauon",
         "brave",
@@ -810,10 +822,10 @@ transition_on_startup = true
     order = "alphabetical"
 
     [wallpaper.default]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6k1dj7.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-k8rk67.jpg"
 
     [wallpaper.last]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6k1dj7.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-k8rk67.jpg"
 
     [wallpaper.monitor.DP-1]
     directory = "/home/lemontree/Pictures/Wallpaper/DP-1"
@@ -822,10 +834,10 @@ transition_on_startup = true
     directory = "/home/lemontree/Pictures/Wallpaper/DP-2"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6k1dj7.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-k8rk67.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6k1dj7.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-k8rk67.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/home/lemontree/Drive/4TB Drive/Wallpaper/wallhaven-6k38g7.jpg"

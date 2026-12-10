@@ -1,0 +1,25 @@
+[output.DP-1]
+mode = "3440x1440@180"
+position = [6000, 0]
+scale = 1
+vrr = "fullscreen"
+hdr = "on"
+sdr_white = 203
+# sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
+sdr_transfer = "gamma22"
+# color_profile = "edid" # Or an ICC path. sdr_gamut = "srgb" enables SDR LUT mapping and optional vcgt calibration.
+direct_scanout = true
+tearing = true
+sdr_gamut = "srgb"
+
+[output.DP-2]
+mode = "3840x2160@59.997002"
+position = [0, 0]
+scale = 1.5
+vrr = "fullscreen"
+hdr = "on"
+sdr_white = 203
+sdr_transfer = "gamma22"
+direct_scanout = true
+tearing = true
+sdr_gamut = "srgb"
