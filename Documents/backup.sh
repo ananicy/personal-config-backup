@@ -28,8 +28,8 @@ rsync -av --delete ~/.local/share/TauonMusicBox/tauon.conf ~/git/personal-config
 rsync -av --delete ~/.local/share/sounds ~/git/personal-config-backup/.local/share/
 
 rsync -av --delete ~/Drive/4TB\ Drive/Documents/commands.txt ~/git/personal-config-backup/Documents/
-rsync -av --delete ~/Drive/4TB\ Drive/Documents/backup.txt ~/git/personal-config-backup/Documents/
-rsync -av --delete ~/Drive/4TB\ Drive/Documents/sync.txt ~/git/personal-config-backup/Documents/
+rsync -av --delete ~/Drive/4TB\ Drive/Documents/backup.sh ~/git/personal-config-backup/Documents/
+rsync -av --delete ~/Drive/4TB\ Drive/Documents/sync.sh ~/git/personal-config-backup/Documents/
 rsync -av --delete ~/Drive/4TB\ Drive/Documents/Default.m3u8 ~/git/personal-config-backup/Documents/
 
 rsync -av --delete ~/.local/state/noctalia/settings.toml ~/git/personal-config-backup/.local/state/noctalia/
@@ -45,3 +45,8 @@ sudo rsync -av --delete /etc/greetd/config.toml ~/git/personal-config-backup/sys
 
 sudo rsync -av --delete /var/lib/noctalia-greeter/greeter.toml ~/git/personal-config-backup/system/var/lib/noctalia-greeter/
 sudo rsync -av --delete /var/lib/noctalia-greeter/sync.toml ~/git/personal-config-backup/system/var/lib/noctalia-greeter/
+
+cd ~/git/personal-config-backup/
+git add .
+git commit -m "backup"
+git push
