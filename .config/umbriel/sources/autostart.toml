@@ -1,2 +1,2 @@
 [general]
-autostart = ["noctalia", "protonvpn-app"]
+autostart = ["noctalia", "protonvpn-app", "steam"]

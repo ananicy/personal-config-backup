@@ -12,41 +12,44 @@ theme_mode = "dark"
 
     [appearance.palette]
     error = "#FFB4AB"
-    hover = "#EDB8CC"
+    hover = "#EBB8CF"
     on_error = "#690005"
-    on_hover = "#482535"
-    on_primary = "#31285F"
-    on_secondary = "#312E41"
-    on_surface = "#E6E1E9"
+    on_hover = "#482537"
+    on_primary = "#2E295F"
+    on_secondary = "#302E41"
+    on_surface = "#E5E1E9"
     on_surface_variant = "#C9C5D0"
-    on_tertiary = "#482535"
-    outline = "#48454E"
-    primary = "#C9BEFF"
-    secondary = "#C9C3DC"
+    on_tertiary = "#482537"
+    outline = "#47464F"
+    primary = "#C6BFFF"
+    secondary = "#C8C3DC"
     shadow = "#000000"
-    surface = "#141318"
+    surface = "#131318"
     surface_variant = "#201F25"
-    tertiary = "#EDB8CC"
+    tertiary = "#EBB8CF"
 
     [appearance.wallpaper]
+    fill_color = "#C6BFFF"
     fill_mode = "crop"
-    path = "/var/lib/noctalia-greeter/wallpaper.jpeg"
+    path = "/var/lib/noctalia-greeter/wallpaper.jpg"
 
     [appearance.wallpapers.DP-1]
+    fill_color = "#C6BFFF"
     fill_mode = "crop"
     path = "/var/lib/noctalia-greeter/wallpaper-DP-1.jpg"
 
     [appearance.wallpapers.DP-2]
+    fill_color = "#C6BFFF"
     fill_mode = "crop"
     path = "/var/lib/noctalia-greeter/wallpaper-DP-2.jpg"
 
 [output]
 layout = "DP-1:0,0; DP-2:6000,0"
 scales = "DP-1:1.000; DP-2:1.500"
-transforms = "DP-1:normal; DP-2:90"
+transforms = "DP-1:normal; DP-2:normal"
 
 [session]
-last = "Mango"
+last = "Umbriel"
 
     [[session.actions]]
     action = "lock"

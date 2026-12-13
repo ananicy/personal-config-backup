@@ -29,4 +29,17 @@ workspaces = 9
 [output.DP-2]
 workspaces = 9
 
+[[scratchpad]]
+name = "discord"
+layout.mode = "scrolling"
+layout.struts = { left = 50, right = 50, top = 50, bottom = 50 }
 
+[[scratchpad]]
+name = "terminal"
+layout.mode = "scrolling"
+layout.struts = { left = 50, right = 50, top = 50, bottom = 50 }
+
+[[scratchpad]]
+name = "other"
+layout.mode = "stacking"
+layout.struts = { left = 50, right = 50, top = 50, bottom = 50 }

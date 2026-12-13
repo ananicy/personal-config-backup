@@ -136,7 +136,6 @@ order = [ "Default-Bar", "Fullscreen-Bar" ]
         opacity = 0.3999999761581421
         padding = 6.0
         radius = 6.0
-        widget_spacing = 0
 
     [bar.Fullscreen-Bar]
     background_opacity = 0.0
@@ -822,10 +821,10 @@ transition_on_startup = true
     order = "alphabetical"
 
     [wallpaper.default]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-k8rk67.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-qzve5q.jpg"
 
     [wallpaper.last]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-k8rk67.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-qzve5q.jpg"
 
     [wallpaper.monitor.DP-1]
     directory = "/home/lemontree/Pictures/Wallpaper/DP-1"
@@ -834,10 +833,10 @@ transition_on_startup = true
     directory = "/home/lemontree/Pictures/Wallpaper/DP-2"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-k8rk67.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-qzve5q.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-k8rk67.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-qzve5q.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/home/lemontree/Drive/4TB Drive/Wallpaper/wallhaven-6k38g7.jpg"
@@ -947,7 +946,7 @@ type = "sysmon"
 [widget.active_window]
 capsule = true
 capsule_radius = 6
-max_length = 650
+max_length = 550
 min_length = 0
 show_empty_label = true
 title_scroll = "always"
@@ -1009,7 +1008,7 @@ color = "primary"
 [widget.media]
 capsule = true
 capsule_opacity = 0.4
-max_length = 450
+max_length = 400
 min_length = 0
 title_scroll = "always"
 

@@ -15,6 +15,7 @@ rsync -av --delete ~/.config/qt6ct ~/git/personal-config-backup/.config/
 rsync -av --delete ~/.config/qt5ct ~/git/personal-config-backup/.config/
 rsync -av --delete ~/.config/environment.d ~/git/personal-config-backup/.config/
 rsync -av --delete ~/.config/mango ~/git/personal-config-backup/.config/
+rsync -av --delete ~/.config/umbriel ~/git/personal-config-backup/.config/
 rsync -av --delete ~/.config/yazi ~/git/personal-config-backup/.config/
 rsync -av --delete ~/.config/equibop/themes/transparent.theme.css ~/git/personal-config-backup/.config/equibop/themes/
 rsync -av --delete ~/.config/micro/settings.json ~/git/personal-config-backup/.config/micro/

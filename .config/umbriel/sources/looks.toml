@@ -1,7 +1,7 @@
 [appearance.blur]
 enabled = true
 client_requests = false
-optimized = true
+optimized = false
 passes = 3
 radius = 3
 noise = 0.05
@@ -15,7 +15,7 @@ border_width = 5
 outer_border_width = 0
 corner_radius = 12
 drag_opacity = 0.75
-opaque_fullscreen = true
+opaque_fullscreen = false
 
 [appearance.tab_bar]
 style = "titles"
