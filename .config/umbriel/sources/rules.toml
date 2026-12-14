@@ -52,30 +52,30 @@ default_scratchpad = "discord"
 match.app_id = "^proton-pass$"
 default_floating_size_px = { width = 1080, height = 720 }
 default_scratchpad = "other"
-
 [[window_rule]]
 match.app_id = "^org.localsend.localsend_app$"
 default_floating_size_px = { width = 1080, height = 720 }
 default_scratchpad = "other"
-
 [[window_rule]]
 match.app_id = "^proton-mail$"
 default_floating_size_px = { width = 1080, height = 720 }
 default_scratchpad = "other"
-
 [[window_rule]]
 match.app_id = "^tauonmb$"
+default_floating_size_px = { width = 1080, height = 720 }
+default_scratchpad = "other"
+[[window_rule]]
+match.app_id = "^proton-authenticator$"
+default_floating_size_px = { width = 1080, height = 720 }
+default_scratchpad = "other"
+[[window_rule]]
+match.app_id = "^com.vysp3r.ProtonPlus$"
 default_floating_size_px = { width = 1080, height = 720 }
 default_scratchpad = "other"
 
 [[window_rule]]
 match.app_id = "^org.gnome.Calculator$"
 default_floating_size_px = { width = 480, height = 854 }
-default_scratchpad = "other"
-
-[[window_rule]]
-match.app_id = "^proton-authenticator$"
-default_floating_size_px = { width = 1080, height = 720 }
 default_scratchpad = "other"
 
 #Noctalia default
