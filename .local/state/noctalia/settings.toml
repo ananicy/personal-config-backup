@@ -821,10 +821,10 @@ transition_on_startup = true
     order = "alphabetical"
 
     [wallpaper.default]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-qzve5q.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6d5k6x.jpg"
 
     [wallpaper.last]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-qzve5q.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6d5k6x.jpg"
 
     [wallpaper.monitor.DP-1]
     directory = "/home/lemontree/Pictures/Wallpaper/DP-1"
@@ -833,10 +833,10 @@ transition_on_startup = true
     directory = "/home/lemontree/Pictures/Wallpaper/DP-2"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-qzve5q.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6d5k6x.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-qzve5q.jpg"
+    path = "/home/lemontree/Pictures/Wallpaper/DP-1/wallhaven-6d5k6x.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/home/lemontree/Drive/4TB Drive/Wallpaper/wallhaven-6k38g7.jpg"

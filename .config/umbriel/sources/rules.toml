@@ -73,6 +73,11 @@ match.app_id = "^org.gnome.Calculator$"
 default_floating_size_px = { width = 480, height = 854 }
 default_scratchpad = "other"
 
+[[window_rule]]
+match.app_id = "^proton-authenticator$"
+default_floating_size_px = { width = 1080, height = 720 }
+default_scratchpad = "other"
+
 #Noctalia default
 
 [[window_rule]]
