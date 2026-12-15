@@ -35,10 +35,6 @@ rsync -av --delete ~/Drive/4TB\ Drive/Documents/Default.m3u8 ~/git/personal-conf
 rsync -av --delete ~/.local/state/noctalia/settings.toml ~/git/personal-config-backup/.local/state/noctalia/
 rsync -av --delete ~/.local/state/noctalia/state.toml ~/git/personal-config-backup/.local/state/noctalia/
 
-rsync -av --delete ~/.steam/steam/local.vdf ~/git/personal-config-backup/.steam/steam/
-rsync -av --delete ~/.steam/steam/userdata/219325646/config/localconfig.vdf ~/git/personal-config-backup/.steam/steam/userdata/219325646/config/
-rsync -av --delete ~/.steam/steam/userdata/219325646/config/compat.vdf ~/git/personal-config-backup/.steam/steam/userdata/219325646/config/
-
 sudo rsync -av --delete /etc/pam.d/greetd ~/git/personal-config-backup/system/etc/pam.d/
 
 sudo rsync -av --delete /etc/greetd/config.toml ~/git/personal-config-backup/system/etc/greetd/

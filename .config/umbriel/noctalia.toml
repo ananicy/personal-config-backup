@@ -15,7 +15,7 @@ unfocused = "#4a454eFF"
 outer = "#151218FF"
 
 [colors.overview]
-background_tint = "#15121888"
+background_tint = "#00000088"
 badge = "#dab9f9FF"
 workspace_background = "#151218FF"
 
